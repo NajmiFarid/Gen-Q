@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <title>Little Caliphs Taipan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Little Caliphs Taipan</h1>
+    <p>Little Caliphs Generasi Quran</p>
+</header>
+
+<nav class="navbar">
+  <div class="nav-logo">Little Caliphs</div>
+  <div class="menu-icon" id="menu-icon">
+    &#9776; <!-- simbol hamburger -->
+  </div>
+  <ul class="nav-menu" id="nav-menu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="#">About Us</li>
+    <li><a href="career.html">Career</a></li>
+    <li class="dropdown">
+      <a href="#" class="dropbtn">Branches ▾</a>
+      <ul class="dropdown-content">
+        <li><a href="cawangan-taipan.html">Taipan Senawang</a></li>
+        <li><a href="cawangan-tampin.html">Tampin</a></li>
+        <li><a href="cawangan-bahau.html">Bahau</a></li>
+        <li><a href="cawangan-jelebu.html">Jelebu</a></li>
+      </ul>
+    </li>
+    <li><a href="#">Hubungi Kami</a></li>
+  </ul>
+</nav>
+
+
+<section>
+    <h2>Galeri Tadika</h2>
+    <div class="gallery">
+        <img src="images/taipan/1.jpeg" alt="Aktiviti 1">
+        <img src="images/taipan/2.jpeg" alt="Aktiviti 2">
+        <img src="images/taipan/3.jpeg" alt="Aktiviti 3">
+    </div>
+</section>
+
+
+<section class="organisasi">
+    <h2>Organisasi</h2>
+
+    <div class="org-level ceo">
+        <img src="images/taipan/1.jpeg" alt="CEO">
+        <h3>Nama CEO</h3>
+        <p>CEO</p>
+    </div>
+
+    <div class="org-level coo">
+        <img src="images/taipan/1.jpeg" alt="COO">
+        <h3>Nama COO</h3>
+        <p>COO</p>
+    </div>
+
+    <div class="org-level principal">
+        <img src="images/taipan/1.jpeg" alt="Principal">
+        <h3>Nama Principal</h3>
+        <p>Principal</p>
+    </div>
+
+    <div class="org-level teachers">
+        <div class="teacher">
+            <img src="images/taipan/1.jpeg" alt="Teacher 1">
+            <h4>Nama Teacher 1</h4>
+            <p>Guru Kelas</p>
+        </div>
+        <div class="teacher">
+            <img src="images/taipan/1.jpeg" alt="Teacher 2">
+            <h4>Nama Teacher 2</h4>
+            <p>Guru Kelas</p>
+        </div>
+        <div class="teacher">
+            <img src="images/taipan/1.jpeg" alt="Teacher 3">
+            <h4>Nama Teacher 3</h4>
+            <p>Guru Kelas</p>
+        </div>
+        <div class="teacher">
+            <img src="images/taipan/1.jpeg" alt="Teacher 4">
+            <h4>Nama Teacher 4</h4>
+            <p>Guru Kelas</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Berminat Mendaftar?</h2>
+
+    <form data-cawangan="Taipan" onsubmit="hantarWhatsApp(event)">
+        <label>Nama Ibu / Bapa</label><br>
+        <input type="text" id="nama" required><br><br>
+
+        <label>Nombor Telefon</label><br>
+        <input type="tel" id="telefon" required><br><br>
+
+        <label>Umur Anak</label><br>
+        <input type="text" id="umur"><br><br>
+
+        <button type="submit">Hantar</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Little Caliphs Generasi Quran</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
